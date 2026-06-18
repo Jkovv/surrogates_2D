@@ -1,0 +1,10 @@
+*.json 
+*.pt 
+*.pth 
+*.h5 
+*.weights 
+*.vtk 
+*.npy 
+*.npz 
+*.pkl 
+*.csv 
